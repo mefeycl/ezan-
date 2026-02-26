@@ -5,9 +5,6 @@ backend:
 media_folder: "assets/uploads"
 public_folder: "/assets/uploads"
 
-site_url: "/"
-display_url: "/"
-
 collections:
   - name: "content"
     label: "İçerik"
